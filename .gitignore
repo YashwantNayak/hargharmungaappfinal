@@ -1,0 +1,10 @@
+uploads/
+modelFile/
+*.h5
+*.jpg
+*.jpeg
+node_modules/
+.expo/
+.DS_Store
+*.log
+.env
